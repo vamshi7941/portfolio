@@ -1,35 +1,66 @@
-# React + TypeScript + Vite
+# Vamshidhar Dawoor - Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive portfolio for **Vamshidhar Dawoor**, Full-Stack Developer. The site presents my experience, technical toolkit, highlighted projects, and contact information.
 
-Currently, two official plugins are available:
+**Live site:** https://vamshi7941.github.io/portfolio/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Highlights
 
-## React Compiler
+- Animated, mobile-friendly interface
+- About, experience, project, and contact sections
+- Filterable project portfolio and project detail views
+- Responsive navigation and email-based contact form
+- GitHub Pages deployment through GitHub Actions
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Featured Work
 
-## Expanding the Oxlint configuration
+- Interactive 3D Car Specification Viewer
+- Sri Naveena Sweets & Bakery
+- Hamsini Silks
+- Bus Dost
+- Lost & Found
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+## Technology Stack
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+- **Frontend:** React, TypeScript, Vite, Vue.js, Nuxt.js, Tailwind CSS
+- **Backend:** Node.js, Express.js, Java, Spring Boot
+- **Databases:** MongoDB, PostgreSQL
+- **Other Tools:** Git, GitHub, REST APIs, JWT, Kafka
+
+## Local Development
+
+Requirements: Node.js 20 or newer.
+
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
-# portfolio
-# portfolio
-# portfolio
+Vite prints the local URL when the development server starts.
+
+## Production Build
+
+```bash
+npm run lint
+npm run build
+npm run preview
+```
+
+The production output is written to `dist/`.
+
+## GitHub Pages Deployment
+
+This repository includes `.github/workflows/deploy.yml`.
+
+1. Push changes to the `main` branch.
+2. Open **Repository Settings > Pages**.
+3. Under **Build and deployment**, select **GitHub Actions**.
+4. Wait for the **Deploy Portfolio** workflow to finish.
+
+The workflow installs dependencies, runs lint and build checks, uploads `dist/`, and deploys the site to GitHub Pages.
+
+## Contact
+
+- **Email:** vamshidhardawoor644@gmail.com
+- **GitHub:** https://github.com/vamshi7941
+- **LinkedIn:** https://www.linkedin.com/in/vamshidharonline

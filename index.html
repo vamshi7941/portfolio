@@ -3,13 +3,21 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
     <meta name="theme-color" content="#0F1025" />
     <meta name="description" content="Portfolio of Vamshidhar Dawoor, a Full-Stack Developer with experience in React, Vue, Node.js, Java, and Spring Boot." />
     <meta property="og:title" content="Vamshidhar Dawoor | Full-Stack Developer" />
     <meta property="og:description" content="Full-Stack Developer building scalable web applications and AI-powered solutions." />
     <meta property="og:type" content="website" />
     <title>Vamshidhar Dawoor | Full-Stack Developer</title>
+    <script>
+      (function () {
+        if (window.location.search.startsWith('?/')) {
+          var route = window.location.search.slice(1);
+          window.history.replaceState(null, '', '%BASE_URL%' + route.replace(/^\/+/, '') + window.location.hash);
+        }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

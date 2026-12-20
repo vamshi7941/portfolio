@@ -18,5 +18,5 @@ function RouteMeta() {
 }
 
 export default function App() {
-  return <BrowserRouter><RouteMeta /><Suspense fallback={<div className="page-loader" role="status">Loading…</div>}><Routes><Route element={<Layout />}><Route index element={<Home />} /><Route path="projects" element={<Projects />} /><Route path="experience" element={<Experience />} /><Route path="contact" element={<Contact />} /><Route path="*" element={<NotFound />} /></Route></Routes></Suspense></BrowserRouter>
+  return <BrowserRouter basename={import.meta.env.BASE_URL}><RouteMeta /><Suspense fallback={<div className="page-loader" role="status">Loading…</div>}><Routes><Route element={<Layout />}><Route index element={<Home />} /><Route path="projects" element={<Projects />} /><Route path="experience" element={<Experience />} /><Route path="contact" element={<Contact />} /><Route path="*" element={<NotFound />} /></Route></Routes></Suspense></BrowserRouter>
 }
