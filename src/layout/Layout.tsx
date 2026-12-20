@@ -33,7 +33,18 @@ export default function Layout() {
       <footer>
         <div><Link className="brand footer-brand" to="/"><span className="brand-mark">VD</span><span>Vamshidhar Dawoor</span></Link><p>Building thoughtful digital products with engineering purpose.</p></div>
         <div className="footer-links"><span>Navigate</span>{nav.map(([to, label]) => <Link key={to} to={to}>{label}</Link>)}</div>
-        <div className="footer-social"><span>Connect</span><a href="mailto:vamshidhardawoor644@gmail.com" aria-label="Email"><Mail /></a><a href="#" aria-label="GitHub unavailable"><FaGithub /></a><a href="#" aria-label="LinkedIn unavailable"><FaLinkedin /></a></div>
+        <div className="footer-social">
+          <span>Connect</span>
+          <a href="mailto:vamshidhardawoor644@gmail.com" aria-label="Email">
+            <Mail />
+          </a>
+          <a href="https://github.com/vamshi7941" aria-label="GitHub unavailable">
+            <FaGithub />
+          </a>
+          <a href="https://www.linkedin.com/in/vamshidharonline" aria-label="LinkedIn unavailable">
+            <FaLinkedin />
+          </a>
+        </div>
         <div className="footer-bottom">© {currentYear} Vamshidhar Dawoor</div>
       </footer>
     </div>

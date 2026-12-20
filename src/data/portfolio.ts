@@ -18,6 +18,6 @@ export const databaseSkills = ['MongoDB', 'PostgreSQL']
 export const toolSkills = ['Git', 'GitHub', 'Claude Code', 'OpenAI', 'Github Copilot', 'NPM', ]
 
 export const experience = [
-  { company: 'Perficient India Pvt Ltd', role: 'Technical Consultant', period: 'May 2024 – December 2026', highlights: ['React component development', 'DATA4YOU MARVEL Global Release 2.4', 'MARVEL–EDC integration', 'EV Rebate Portal using Nuxt.js', 'Compare Assets functionality', 'Enterprise release support', 'Extra Mile Awards'] },
+  { company: 'Perficient India Pvt Ltd', role: 'Technical Consultant', period: 'May 2024 – December 2026', highlights: ['Frontend development', 'JnJ DATA4YOU MARVEL Global Release 2.4', 'JnJ MARVEL–EDC integration', 'Maritz EV Rebate Portal using Nuxt.js', 'Compare Assets functionality', 'Enterprise release support', 'Extra Mile Awards'] },
   { company: 'SDC, VIT-AP', role: 'Project Intern', period: 'February 2024 – May 2024', highlights: ['Led Lost & Found application development', 'Supported 3,500+ students', 'Tracked 1,000+ items', 'Reduced resolution time by 30%'] },
 ]

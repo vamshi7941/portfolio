@@ -41,7 +41,7 @@ export default function Home() {
 
       <section className="section" id="about"><div className="container"><Reveal><div className="section-heading"><span>01 / About</span><h2>Engineering with purpose.</h2></div></Reveal>
         <div className="about-grid"><Reveal className="about-copy"><p className="lead">Full-Stack Developer with 3+ years of experience designing and delivering scalable web applications.</p><p>I work across React, Vue/Nuxt, Node.js, Java, and Spring Boot to build enterprise applications, REST APIs, microservices, authentication flows, CI/CD pipelines, and AI-powered solutions.</p><p>Previously, I contributed to enterprise projects for Johnson & Johnson and Maritz at Perficient India.</p><Link className="text-link" to="/experience">Explore my journey <ArrowRight size={17} /></Link></Reveal>
-        <Reveal className="about-visual"><div className="portrait-card"><div className="portrait-grid" /><div className="portrait-code">&lt;/&gt;</div><div className="portrait-status"><span />Open to collaboration</div></div></Reveal></div>
+          <Reveal className="about-visual"><div className="portrait-card"><div className="portrait-grid" /><div className="portrait-code">&lt;/&gt;</div><div className="portrait-status"><span />Open to collaboration</div></div></Reveal></div>
       </div></section>
 
       <section className="section skills-section"><div className="container"><Reveal><div className="section-heading"><span>02 / Toolkit</span><h2>Technologies I work with.</h2></div></Reveal><div className="skills-grid">{skillGroups.map(([title, skills, tone]) => <Reveal key={title}><div className={`skill-card tone-${tone}`}><h3>{title}</h3><div>{skills.map(skill => <span key={skill}>{skill}</span>)}</div></div></Reveal>)}</div></div></section>
@@ -49,7 +49,17 @@ export default function Home() {
       <section className="section"><div className="container"><Reveal><div className="section-heading"><span>03 / Highlights</span><h2>A track record of impact.</h2></div></Reveal><div className="highlights-grid">
         {[['01', 'Extra Mile Awards', 'Recognized consecutively in Q1 and Q2 2025 for delivering beyond expectations.'], ['02', 'Project Impact', 'Built solutions supporting thousands of users and improving operational efficiency.'], ['03', 'Enterprise Development', 'Experience delivering scalable, release-ready applications in global enterprise environments.']].map(([number, title, text]) => <Reveal key={title}><article className="highlight-card"><span>{number}</span><h3>{title}</h3><p>{text}</p></article></Reveal>)}</div></div></section>
 
-      <section className="cta-section"><Reveal><div className="container cta-card"><div><span>Have a project in mind?</span><h2>Let's build something<br />impactful together.</h2></div><Link className="button button-light" to="/contact">Contact Me <ArrowRight size={18} /></Link></div></Reveal></section>
+      <section className="cta-section">
+        <Reveal><div className="container cta-card">
+          <div><span>Have a project in mind?</span>
+            <h2>Let's build something<br />impactful together.</h2>
+          </div>
+          <Link className="button button-light" to="/contact">
+            Contact Me <ArrowRight size={18} />
+          </Link>
+        </div>
+        </Reveal>
+      </section>
     </>
   )
 }
