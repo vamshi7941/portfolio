@@ -57,6 +57,8 @@ This repository includes `.github/workflows/deploy.yml`.
 3. Under **Build and deployment**, select **GitHub Actions**.
 4. Wait for the **Deploy Portfolio** workflow to finish.
 
+The workflow also passes `enablement: true` to `actions/configure-pages` so it can attempt to enable Pages automatically. If GitHub reports that Pages is unavailable, an organization or repository administrator may need to enable Pages once from **Settings > Pages**.
+
 The workflow installs dependencies, runs lint and build checks, uploads `dist/`, and deploys the site to GitHub Pages.
 
 ## Contact
