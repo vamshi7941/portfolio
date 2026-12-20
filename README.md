@@ -2,7 +2,7 @@
 
 A responsive portfolio for **Vamshidhar Dawoor**, Full-Stack Developer. The site presents my experience, technical toolkit, highlighted projects, and contact information.
 
-**Live site:** https://vamshi7941.github.io/portfolio/
+**Live site:** https://vamshidhar.dev/
 
 ## Highlights
 
@@ -60,6 +60,15 @@ This repository includes `.github/workflows/deploy.yml`.
 The workflow also passes `enablement: true` to `actions/configure-pages` so it can attempt to enable Pages automatically. If GitHub reports that Pages is unavailable, an organization or repository administrator may need to enable Pages once from **Settings > Pages**.
 
 The workflow installs dependencies, runs lint and build checks, uploads `dist/`, and deploys the site to GitHub Pages.
+
+## Custom Domain
+
+The repository includes `public/CNAME` with `vamshidhar.dev`. GitHub Pages is configured to use that custom domain.
+
+DNS configuration:
+
+- Apex `A` records point to GitHub Pages: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, and `185.199.111.153`
+- `www` is configured as a `CNAME` to `vamshi7941.github.io`
 
 ## Contact
 

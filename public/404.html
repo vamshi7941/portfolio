@@ -4,12 +4,9 @@
     <meta charset="utf-8" />
     <meta name="robots" content="noindex" />
     <script>
-      const repoBase = '/portfolio/';
       const path = window.location.pathname;
-      const route = path.startsWith(repoBase)
-        ? path.slice(repoBase.length)
-        : path.replace(/^\/+/, '');
-      window.location.replace(repoBase + '?/' + route + window.location.search + window.location.hash);
+      const route = path.replace(/^\/+/, '');
+      window.location.replace('/?/' + route + window.location.search + window.location.hash);
     </script>
   </head>
   <body></body>
